@@ -1,0 +1,13 @@
+method,setting,full_passes,mean_normalized_loss,fallback_calls,candidate_order
+OSQP MPC,"[8, 0.5]",3,5.191841724492884,53,0
+OSQP MPC,"[12, 0.5]",3,4.81686542048513,97,1
+OSQP MPC,"[12, 2.0]",3,5.49629328911912,386,2
+OSQP MPC,"[16, 1.0]",3,5.520010515127061,468,3
+Fixed-weight torque,[0.01],3,4.930026118897018,0,0
+Fixed-weight torque,[0.1],3,4.7654305503759256,0,1
+Fixed-weight torque,[0.4],3,4.703708170380473,0,2
+Fixed-weight torque,[1.0],3,4.698101277297678,0,3
+Computed torque,"[0.03, 0.08]",1,8.204010471936032,0,0
+Computed torque,"[0.1, 0.08]",2,8.666211935299883,0,1
+Computed torque,"[0.3, 0.08]",3,8.603736750220921,0,2
+Computed torque,"[0.1, 0.15]",1,8.25980649744291,0,3

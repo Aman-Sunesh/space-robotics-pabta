@@ -1,0 +1,13 @@
+{
+  "selection": "highest development all-criteria count; break ties by mean log(1+RMS_mm), then worst attitude",
+  "parameters": {
+    "Computed torque": [
+      0.03,
+      0.08
+    ],
+    "Fixed-weight torque": [
+      0.1,
+      null
+    ]
+  }
+}

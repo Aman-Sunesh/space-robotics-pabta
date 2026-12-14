@@ -1,0 +1,78 @@
+{
+  "c01p2_0.05_PABTA_True payload model": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_PABTA_Zero closing speed": {
+    "speed_m_s": 0.0,
+    "linear_residual": 0.0,
+    "angular_residual": 3.885780586188048e-16,
+    "contact_residual": 4.224692056998527e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 1.3211260394454924e-17,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      3.1879279236935193e-18,
+      -4.386645896269784e-18,
+      2.7205229803784096e-19
+    ],
+    "impact_loss": 0.0,
+    "impact_energy_residual": 2.6020852139652106e-18
+  },
+  "c01p2_0.05_OSQP MPC_True payload model": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_OSQP MPC_Zero closing speed": {
+    "speed_m_s": 0.0,
+    "linear_residual": 0.0,
+    "angular_residual": 3.885780586188048e-16,
+    "contact_residual": 4.224692056998527e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 1.3211260394454924e-17,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      3.1879279236935193e-18,
+      -4.386645896269784e-18,
+      2.7205229803784096e-19
+    ],
+    "impact_loss": 0.0,
+    "impact_energy_residual": 2.6020852139652106e-18
+  }
+}

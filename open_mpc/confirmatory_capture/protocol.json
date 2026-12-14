@@ -1,0 +1,111 @@
+{
+  "design": "24 distinct physical captures crossed with both attitude targets. Four capture phases per mass and path pair, with disturbances rotated across phase.",
+  "reference": "Single continuous periodic 20 mm Cartesian reference, 10 s period with a 2 s acceleration ramp. Capture occurs while moving. End at capture plus 11 s.",
+  "starting_pose_reason": "Bare-arm link headings +45, -30 and -90 degrees selected from geometry. Same posture and reference for all payloads without dynamic or oracle search.",
+  "primary": "All task criteria met on the unchanged timed reference. Each budget is a separate requirement applied to each physical capture. Both retained.",
+  "tracking_rms_mm": 2.0,
+  "terminal_mm": 2.0,
+  "attitude_deg": [
+    0.05,
+    0.25
+  ],
+  "speed_rad_s": 0.25,
+  "accel_rad_s2": 4.0,
+  "torque_slack_nm": 1e-09,
+  "motor_stall_nm": 54.2460596133,
+  "motor_no_load_rad_s": 8.0,
+  "scoring_window": "capture sample through capture+11 s inclusive",
+  "control_s": 0.02,
+  "substeps": 8,
+  "integration": "RK4",
+  "plant": "ROBOT from run_experiments.py",
+  "contact": "Original rigid inelastic attachment with continuous positions and logged velocity jump. Impulse is not a finite acceleration sample.",
+  "observations": "Paired deterministic noise and bias. Delayed profile uses previous observation from the second sample in each phase. Capture sample uses current observation.",
+  "deadline_policy": "Primary physics replays are deterministic and use finite commands regardless of host time. Separate serial timing-replay holds the last finite accepted torque when compute exceeds 20 ms, subject to plant motor clipping.",
+  "solver_policy": "Original PABTA/fixed use the returned finite projected iterate and log residuals above the native 1e-6 stop threshold. MPC retains its native clipped rate-damping fallback. A nonfinite request holds the prior accepted command. Fallback-free operational pass also reported separately.",
+  "original_pabta": {
+    "iterations": 4000,
+    "attitude_penalty": 100,
+    "speed_penalty": 100
+  },
+  "mpc": {
+    "qp": "frozen local output prediction and hard motor bounds, soft attitude/rate/acceleration",
+    "osqp": "1.0.5",
+    "eps_abs": 0.0002,
+    "eps_rel": 0.0002,
+    "max_iterations": 800,
+    "constraint_acceptance": 0.005,
+    "preview": "prescribed reference only",
+    "reported_status_codes": {
+      "1": "solved",
+      "2": "solved inaccurate",
+      "7": "maximum iterations"
+    }
+  },
+  "xu_rls": "Reset kinematic RLS covariance to 100I at capture. Keep fitted approach estimate and original dynamic update.",
+  "calibration": "Six distinct development cases per option. Maximize full passes, then minimize mean log1p normalized RMS, terminal, attitude, speed and acceleration sum, then fallback count, then grid order.",
+  "candidate_grid": {
+    "OSQP MPC": [
+      [
+        8,
+        0.5
+      ],
+      [
+        12,
+        0.5
+      ],
+      [
+        12,
+        2.0
+      ],
+      [
+        16,
+        1.0
+      ]
+    ],
+    "Fixed-weight torque": [
+      [
+        0.01
+      ],
+      [
+        0.1
+      ],
+      [
+        0.4
+      ],
+      [
+        1.0
+      ]
+    ],
+    "Computed torque": [
+      [
+        0.03,
+        0.08
+      ],
+      [
+        0.1,
+        0.08
+      ],
+      [
+        0.3,
+        0.08
+      ],
+      [
+        0.1,
+        0.15
+      ]
+    ]
+  },
+  "diagnostics": "All PABTA/MPC disagreements rerun with true model or with zero relative closing speed, each tested separately. True model is diagnostic only.",
+  "visual_case_rule": "Use one physical case from each direction of disagreement if present. Choose smallest case ID by direction. If there are none, use c03p01_0.05.",
+  "sources": {
+    "run_experiments.py": "c14af691333abf3dc796ae5c4f8c8d9798e2118c7e6644ac08c91275075c3b3a",
+    "sources\\original_pabta\\study.py": "b3fe09a873b30e145ddd44b5505369ff11b5815c9099b7209bda7b919a832766",
+    "sources\\original_pabta\\confirm.py": "8e2cec6b837b9fb7a4e932c5b7c01d4e1731a0d99aa6194a46c9a04c446b463a",
+    "open_mpc\\torque_mpc.py": "0924cc05bb57b68a96d93a46da894a5fe49b4fd9e50f29de6ab4e5b8ae48b397",
+    "open_mpc\\mission_benchmark.py": "7403232580681b85247d04e5c2627b8100b5e33fba1c33c4c47ed2d7d28fab41",
+    "open_mpc\\confirm_capture.py": "635bd691856102dccade77ab85a8f7778aa1fc2af93437b22963b8283b120f53"
+  },
+  "development_sha256": "951cddd457de5daa6261393b74c02a408330816448d16d20174c86c77708f4c1",
+  "confirmatory_sha256": "31eeebab79446a6eadb5da817b2a828e6a8463ad2ac6fa83ee4cd7823632f0c5"
+}

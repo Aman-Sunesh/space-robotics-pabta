@@ -1,0 +1,6386 @@
+{
+  "c01p1_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p1_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 4.85722573273506e-17,
+    "contact_residual": 3.0296738316641145e-18,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.002438739676472492,
+    "position_world": [
+      3.0274037254267507,
+      -0.9153017785404438
+    ],
+    "impulse": [
+      0.0013778452384176185,
+      0.018697996742824165,
+      0.00017324582772955432
+    ],
+    "impact_loss": 3.747935908168798e-05,
+    "impact_energy_residual": 4.336808689942018e-19
+  },
+  "c01p2_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p2_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 6.938893903907228e-18,
+    "angular_residual": 7.121039868884793e-16,
+    "contact_residual": 2.1490244420875538e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.007288230855090693,
+    "position_world": [
+      3.002168985474287,
+      -0.9281556101083952
+    ],
+    "impulse": [
+      0.003824248156105957,
+      0.05647232539148076,
+      0.000766288342063329
+    ],
+    "impact_loss": 0.00033945014406735856,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c01p3_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p3_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 2.220446049250313e-16,
+    "contact_residual": 1.1676303032489468e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.013165988786919899,
+    "position_world": [
+      3.0148725369992255,
+      -0.9539002871998816
+    ],
+    "impulse": [
+      0.0013269319002208152,
+      0.10620651344120029,
+      0.002101450307558325
+    ],
+    "impact_loss": 0.0011677495930532147,
+    "impact_energy_residual": 1.3010426069826053e-18
+  },
+  "c01p4_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c01p4_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 2.3037127760972e-15,
+    "contact_residual": 3.366573232535947e-17,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.01922278666754031,
+    "position_world": [
+      3.0361189269799342,
+      -0.9488701808444198
+    ],
+    "impulse": [
+      0.003612679190540469,
+      0.1536706592108174,
+      0.0023066861351296384
+    ],
+    "impact_loss": 0.0024577160434473416,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c02p1_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p1_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 5.551115123125783e-16,
+    "contact_residual": 2.314456947552283e-17,
+    "position_residual": 1.1102230246251565e-16,
+    "velocity_jump": 0.010351268749284031,
+    "position_world": [
+      3.0274234008375127,
+      -0.9152809557805222
+    ],
+    "impulse": [
+      0.005837208419016906,
+      0.0795140466017902,
+      0.0013629081300088883
+    ],
+    "impact_loss": 0.0004781418009431222,
+    "impact_energy_residual": 8.673617379884035e-18
+  },
+  "c02p2_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p2_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 2.3314683517128287e-15,
+    "contact_residual": 3.630242727316918e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.01895939352813162,
+    "position_world": [
+      3.002431186863626,
+      -0.9276116202893008
+    ],
+    "impulse": [
+      0.009874602101262316,
+      0.14709786929823868,
+      0.003285149513631245
+    ],
+    "impact_loss": 0.0016210273682866587,
+    "impact_energy_residual": 0.0
+  },
+  "c02p3_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p3_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 3.1401849173675503e-16,
+    "angular_residual": 8.881784197001252e-15,
+    "contact_residual": 9.97387475718331e-17,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.02742446758460902,
+    "position_world": [
+      3.009823322536801,
+      -0.9481293548226186
+    ],
+    "impulse": [
+      0.0019811108737077666,
+      0.22052592458031015,
+      0.006719772914279655
+    ],
+    "impact_loss": 0.00352776276332345,
+    "impact_energy_residual": 2.7755575615628914e-16
+  },
+  "c02p4_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c02p4_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 8.376868672585415e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.0034311573856887186,
+    "position_world": [
+      3.040254430528212,
+      -0.940527457859297
+    ],
+    "impulse": [
+      8.840304367569864e-05,
+      0.027467872768156768,
+      0.0011166964151636133
+    ],
+    "impact_loss": 5.493085376196902e-05,
+    "impact_energy_residual": 1.734723475976807e-18
+  },
+  "c03p1_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p1_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 4.440892098500626e-16,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 1.5134458171544273e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.020166629234339775,
+    "position_world": [
+      3.027377412965849,
+      -0.9153600688488583
+    ],
+    "impulse": [
+      0.005722281381213187,
+      0.15657919846773719,
+      0.00890428052090448
+    ],
+    "impact_loss": 0.0017234879917792031,
+    "impact_energy_residual": 6.938893903907228e-18
+  },
+  "c03p2_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p2_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 1.2878587085651816e-14,
+    "contact_residual": 1.9495998466224347e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.029360811201950665,
+    "position_world": [
+      3.004895227230928,
+      -0.9219405164052714
+    ],
+    "impulse": [
+      0.017552620784059985,
+      0.22570286024183817,
+      0.004699566922991475
+    ],
+    "impact_loss": 0.0036209231229170913,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c03p3_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p3_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 3.469446951953614e-18,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 4.77514978739391e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.003658205442103118,
+    "position_world": [
+      3.0150297509023014,
+      -0.9533810187244383
+    ],
+    "impulse": [
+      0.00018315815800601886,
+      0.02957324326547482,
+      0.0009350216157446749
+    ],
+    "impact_loss": 5.912913937835933e-05,
+    "impact_energy_residual": 3.469446951953614e-18
+  },
+  "c03p4_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c03p4_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 0.0,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 1.534088217679387e-17,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.010985506399084589,
+    "position_world": [
+      3.0402693915132146,
+      -0.9404934182927498
+    ],
+    "impulse": [
+      0.0003112153170704746,
+      0.08801133645505553,
+      0.00391719627569291
+    ],
+    "impact_loss": 0.0005280193548894627,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p1_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p1_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 1.2412670766236366e-16,
+    "angular_residual": 4.551914400963142e-15,
+    "contact_residual": 1.0734915073536949e-16,
+    "position_residual": 2.220446049250313e-16,
+    "velocity_jump": 0.019420098476535794,
+    "position_world": [
+      3.0308503801649835,
+      -0.927467640529714
+    ],
+    "impulse": [
+      0.008674302978040076,
+      0.15095135759375666,
+      0.0023330223437035297
+    ],
+    "impact_loss": 0.0024179986485398652,
+    "impact_energy_residual": 7.216449660063518e-16
+  },
+  "c04p2_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p2_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.734723475976807e-18,
+    "angular_residual": 2.7755575615628914e-16,
+    "contact_residual": 3.509697704217498e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0024256478665990056,
+    "position_world": [
+      3.002176669018597,
+      -0.9312485122038852
+    ],
+    "impulse": [
+      0.0011622708083375026,
+      0.01889574936408602,
+      0.000366692834873201
+    ],
+    "impact_loss": 3.7845836032513185e-05,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p3_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.7755575615628914e-17,
+    "angular_residual": 5.551115123125783e-17,
+    "contact_residual": 4.9256227600994305e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.007227917769641281,
+    "position_world": [
+      3.0150019033797757,
+      -0.9438903850545608
+    ],
+    "impulse": [
+      0.00201312842696152,
+      0.057282470264795236,
+      0.0005170843956079755
+    ],
+    "impact_loss": 0.0003436917016249072,
+    "impact_energy_residual": 2.168404344971009e-19
+  },
+  "c04p4_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c04p4_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 1.6266872857019334e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.013262223274675652,
+    "position_world": [
+      3.040476476876074,
+      -0.9372403798825899
+    ],
+    "impulse": [
+      0.003133438044693834,
+      0.10493928458334585,
+      0.001248373545739943
+    ],
+    "impact_loss": 0.0011541472561569129,
+    "impact_energy_residual": 1.3877787807814457e-17
+  },
+  "c05p1_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p1_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 6.938893903907228e-17,
+    "contact_residual": 1.7976132135941494e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.003443444298741044,
+    "position_world": [
+      3.0274038268454966,
+      -0.9248219393107204
+    ],
+    "impulse": [
+      0.001436393312966737,
+      0.026771143522090857,
+      0.000508552781719473
+    ],
+    "impact_loss": 5.359936235994466e-05,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p2_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 5.721958498152797e-17,
+    "angular_residual": 6.661338147750939e-16,
+    "contact_residual": 3.1712452608221362e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.010326281212550043,
+    "position_world": [
+      3.002187762527035,
+      -0.9313002581296042
+    ],
+    "impulse": [
+      0.004222881179553433,
+      0.0806562276836884,
+      0.002315906712120112
+    ],
+    "impact_loss": 0.00048449286495742534,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p3_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 0.0,
+    "angular_residual": 0.0,
+    "contact_residual": 1.765573165309485e-18,
+    "position_residual": 4.965068306494546e-16,
+    "velocity_jump": 0.018883807523666807,
+    "position_world": [
+      3.0150014762903723,
+      -0.9437779416138279
+    ],
+    "impulse": [
+      0.0023961741604398195,
+      0.15086020972093883,
+      0.006080474896895024
+    ],
+    "impact_loss": 0.0016594685335590467,
+    "impact_energy_residual": 0.0
+  },
+  "c05p4_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c05p4_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 1.1546319456101628e-14,
+    "contact_residual": 4.2649056504665727e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02747683276328689,
+    "position_world": [
+      3.0345855819821206,
+      -0.9421311241016124
+    ],
+    "impulse": [
+      0.004019624830330852,
+      0.2198171203194823,
+      0.004559357393922923
+    ],
+    "impact_loss": 0.0035155148136245262,
+    "impact_energy_residual": 2.7755575615628914e-17
+  },
+  "c06p1_0.05_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.05_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_PABTA": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_OSQP MPC": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_Computed torque": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_Xu": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_Xu + RLS": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p1_0.25_No attitude objective": {
+    "speed_m_s": 0.012,
+    "linear_residual": 2.220446049250313e-16,
+    "angular_residual": 4.440892098500626e-16,
+    "contact_residual": 3.681293459477388e-18,
+    "position_residual": 4.440892098500626e-16,
+    "velocity_jump": 0.011005761614095501,
+    "position_world": [
+      3.0273673683576368,
+      -0.9248100307331413
+    ],
+    "impulse": [
+      0.004663564263421569,
+      0.08563215764817897,
+      0.0019591822420786265
+    ],
+    "impact_loss": 0.0005143523865593497,
+    "impact_energy_residual": 0.0
+  },
+  "c06p2_0.05_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.05_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_PABTA": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_OSQP MPC": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_Computed torque": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_Xu": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_Xu + RLS": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p2_0.25_No attitude objective": {
+    "speed_m_s": 0.022,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.5543122344752192e-15,
+    "contact_residual": 8.347352329280924e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02017758370916723,
+    "position_world": [
+      3.002167097667686,
+      -0.9313249696165489
+    ],
+    "impulse": [
+      0.008717703484577063,
+      0.15758035819561106,
+      0.004685170848966215
+    ],
+    "impact_loss": 0.0017355416654593015,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p3_0.05_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.05_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_PABTA": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_OSQP MPC": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_Computed torque": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_Xu": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_Xu + RLS": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p3_0.25_No attitude objective": {
+    "speed_m_s": 0.032,
+    "linear_residual": 0.0,
+    "angular_residual": 2.220446049250313e-15,
+    "contact_residual": 1.855315709148416e-17,
+    "position_residual": 0.0,
+    "velocity_jump": 0.02928492967085676,
+    "position_world": [
+      3.011206745600956,
+      -0.9413849257333862
+    ],
+    "impulse": [
+      0.005307722979400116,
+      0.23224772798344293,
+      0.01030601130619276
+    ],
+    "impact_loss": 0.003716825431900033,
+    "impact_energy_residual": 3.122502256758253e-17
+  },
+  "c06p4_0.05_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.05_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_PABTA": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_OSQP MPC": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_Fixed-weight torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_Computed torque": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_Xu": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_Xu + RLS": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  },
+  "c06p4_0.25_No attitude objective": {
+    "speed_m_s": 0.004,
+    "linear_residual": 1.1102230246251565e-16,
+    "angular_residual": 1.3322676295501878e-15,
+    "contact_residual": 7.714321534543252e-18,
+    "position_residual": 0.0,
+    "velocity_jump": 0.0036585282512082494,
+    "position_world": [
+      3.040256107212747,
+      -0.9374353799523902
+    ],
+    "impulse": [
+      -0.00025385335989471923,
+      0.02931767217439634,
+      0.0017764289159113195
+    ],
+    "impact_loss": 5.863712376793194e-05,
+    "impact_energy_residual": 8.673617379884035e-19
+  }
+}

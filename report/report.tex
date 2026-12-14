@@ -1,0 +1,314 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx,booktabs,array,url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\graphicspath{{images/}}
+\renewcommand{\dbltopfraction}{0.85}
+\setcounter{dbltopnumber}{2}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\dist}{\operatorname{dist}}
+\begin{document}
+\title{Post-Capture Tracking and Attitude Regulation for a Free-Floating Space Manipulator}
+\author{\IEEEauthorblockN{Aman Sunesh}
+\IEEEauthorblockA{Computer Engineering, New York University Abu Dhabi\\
+Abu Dhabi, United Arab Emirates\\
+\texttt{as18181@nyu.edu}}}
+\maketitle
+
+\begin{abstract}
+When a free-floating manipulator captures an unknown payload during motion, impact changes the system velocity and attachment changes the model used by the controller. We investigate whether the arm can continue tracking the same timed Cartesian trajectory while regulating spacecraft attitude and respecting actuator limits. We extend a planar three-joint reproduction of Xu \emph{et al.} with an inelastic capture model and compare capture-triggered kinematic recursive least squares (RLS) with payload-adaptive budget-aware torque allocation (PABTA). On 24 simulated captures evaluated at two attitude budgets, PABTA passed all criteria in 22 of 48 evaluations, on the same cases as calibrated fixed-weight torque allocation. Predictive torque control passed 21, computed torque 18, and the finite-torque Xu adapters 8 without and 6 with RLS. Removing attitude regulation from PABTA retained 42 tracking passes but eliminated all attitude passes. An exploratory analysis found that PABTA met the combined criteria more often during the first second after capture than the tested torque baselines. This advantage did not yield more full-maneuver passes than fixed weighting.
+\end{abstract}
+
+\begin{IEEEkeywords}
+free-floating space manipulator, payload capture, attitude regulation, torque allocation, adaptive control, reaction null space
+\end{IEEEkeywords}
+
+\section{Introduction}
+When a robotic arm moves on a free-floating spacecraft, the spacecraft can rotate and translate in reaction to the arm. The arm cannot rely on a fixed base as a ground robot can. If the arm captures a payload during motion, the system must also accommodate the momentum brought in by the payload. After attachment, the combined system has a different mass distribution. A command that worked before capture may no longer move the end effector accurately or keep the spacecraft pointed in the desired direction.
+
+Xu \emph{et al.} \cite{xu} proposed an adaptive reaction-null-space (RNS) controller to regulate spacecraft attitude while tracking a Cartesian reference. Our midterm reproduction recovered the main qualitative behavior and showed sensitivity to abrupt changes in terminal-link inertia and to errors in velocity execution. The earlier inertia change did not model an impact or add a mass. The present question is whether the arm can accommodate a physically modeled attachment during tracking without changing the prescribed reference, and whether adapting at capture is sufficient when the joints have finite actuation.
+
+We first change the estimator within Xu's velocity formulation, using kinematic recursive least squares (RLS) initialized at capture with covariance $100I$. We then evaluate payload-adaptive budget-aware torque allocation (PABTA), which estimates the payload mass and axial center-of-mass offset and chooses motor torques directly. The comparison includes fixed-weight and predictive torque methods to test what is gained from scheduling the attitude-restoration weight or predicting future motion. A maneuver is successful only if it tracks the path, keeps the spacecraft within its attitude budget, and respects the scored actuator limits together.
+
+\section{Related Work}
+\subsection{Reactionless Motion After Capture}
+Nguyen-Huynh and Sharf \cite{nguyen} estimate a map from base angular velocity to a reactionless joint-velocity correction using RLS, with adaptation initiated at capture and a reset based on the estimator covariance. A separate momentum-based estimator identifies inertial properties for subsequent stabilization. Jiao \emph{et al.} \cite{jiao} extend the approach to a dual-arm robot and vary the forgetting factor using the prediction error. One arm captures the target while the other compensates for the disturbance. These studies motivate changing estimator memory at capture. Their reactionless objectives do not require one arm to keep following an unchanged timed Cartesian reference through attachment.
+
+\subsection{Concurrent Identification and Motion Control}
+Christidi-Loumpasefski \emph{et al.} \cite{christidi} identify dynamic and kinematic parameters from momentum and end-effector velocity and use the estimates in a torque controller. Their results illustrate the benefit of concurrent identification for trajectory tracking, but the reported numerical example does not introduce a sudden attachment during the tracking task. Dal and Shah \cite{dal} compare velocity- and acceleration-level adaptive reactionless control after two arms grasp a common target. Their acceleration-level approach reduces joint-acceleration tracking errors in the reported simulations. However, the closed-chain constraints and reactionless-motion objective differ from those of the single-arm tracking task here.
+
+\subsection{Research Gap}
+Xu's analysis assumes constant unknown parameters and accurate execution of the commanded joint velocities \cite{xu}. Reinitializing adaptation at capture can help accommodate the model change, but does not ensure that the requested joint motion can be executed. We ask whether the same moving arm can accommodate an attachment impulse, continue the original timed trajectory, and maintain its attitude within the same motor and joint limits. The comparison isolates controller choices on a common simulated plant rather than comparing tracking errors from different tasks.
+
+\section{Model and Control Method}
+\subsection{Frames, Free-Floating Dynamics, and Momentum}
+We use a planar spacecraft with three revolute joints (Fig.~\ref{fig:system}). The inertial frame $\{I\}$ has fixed $x$ and $y$ axes, aligned with the initial spacecraft axes. In the confirmatory suite its origin is the initial spacecraft center of mass. The separate 10 kg example instead translates the initial robot position so that the tool starts at the first prescribed reference point. The spacecraft frame $\{B\}$ is attached to the base center of mass and rotates by $\theta_b$ about the out-of-plane axis, positive counterclockwise. The tool frame $\{E\}$ is centered at the tool grasp point; its $x$ axis points along the terminal link toward the tool, and its $y$ axis is $90^\circ$ counterclockwise from $x$. Let $\vect q=[q_1,q_2,q_3]^T$ be the joint angles, $\vect g=[\dot\theta_b,\dot{\vect q}^{\,T}]^T$, and $\vect x$ the inertial tool position. The spacecraft can translate and rotate, with no external force, external torque, or separate base actuator. Calculations use SI units and radians. Degrees and millimeters are used for selected reported quantities.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{system.pdf}
+\caption{Planar free-floating spacecraft and arm. The payload mass is $m_p$, its planar inertia about its center of mass is $I_p$, and $d_p$ is its axial center-of-mass offset from the grasp point.}
+\label{fig:system}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{architecture.pdf}
+\caption{Original PABTA architecture. The estimated payload updates the torque-to-acceleration maps. The allocator uses a measured-rate motor envelope; the plant clips the request again at the simulated stage rates.}
+\label{fig:architecture}
+\end{figure*}
+
+Between impact events, the system center of mass translates at constant velocity. The reduced inertia matrix $M$ is formed from the rigid-body Jacobians relative to that center of mass. The first row gives
+\begin{equation}
+ H=M_{bb}\dot\theta_b+M_{bq}\dot{\vect q},
+ \label{eq:momentum}
+\end{equation}
+where $H$ is the conserved angular momentum about the system center of mass in the current phase. The simulator reconstructs $\dot\theta_b$ from \eqref{eq:momentum}; it does not set the base rate to zero. From $M\dot{\vect g}+\vect h=[0,\vect\tau^T]^T$, with velocity-dependent term $\vect h$, eliminating the base acceleration gives
+\begin{align}
+ R&=M_{qq}-M_{qb}M_{bb}^{-1}M_{bq},\nonumber\\
+ \vect c&=\vect h_q-M_{qb}M_{bb}^{-1}h_b,\nonumber\\
+ \ddot{\vect q}&=R^{-1}(\vect\tau-\vect c).
+ \label{eq:reduced}
+\end{align}
+Substitution into the base equation and Cartesian acceleration relation gives affine maps from joint torque to $\ddot\theta_b$ and $\ddot{\vect x}$. The physical plant uses the true model, while the torque controllers construct these maps with estimated payload properties.
+
+\subsection{Rigid Payload Attachment}
+At the prescribed capture time $t_c$, the grasp point coincides with the tool. The payload has the specified closing speed along the tool axis and initially the same angular rate as the terminal link. Configuration is continuous, but velocity can jump. Let $\mathcal M$ be the block inertia of the robot and separate payload, $\vect w^-$ their stacked pre-impact velocity, and $J_c$ the map to relative grasp velocity and relative angular velocity. The perfectly inelastic update is
+\begin{equation}
+ \vect w^+=\vect w^--\mathcal M^{-1}J_c^T
+ (J_c\mathcal M^{-1}J_c^T)^{-1}J_c\vect w^- .
+ \label{eq:impact}
+\end{equation}
+This imposes $J_c\vect w^+=0$. The impulse is internal to the robot--payload system. The simulator updates the combined center of mass, its drift velocity, and the angular momentum about it using the resulting state. The end-effector position and reference clock are continuous. This is a rigid latch model, not a simulation of contact compliance, grapple hardware, or approach guidance.
+
+\subsection{Capture-Triggered Kinematic RLS}
+Both Xu baselines compute desired joint velocities using the adaptive RNS law. The simulated plant accepts torques, so a common rate servo maps the bounded velocity command $\dot{\vect q}_r$ to $\hat R\,k_v(\dot{\vect q}_r-\dot{\vect q})+\hat{\vect c}$, with $k_v=20~\mathrm{s}^{-1}$ and the shared motor envelope. One baseline retains both gradient updates. The second retains the dynamic gradient law but replaces kinematic adaptation with RLS using the velocity regressor and a measurement regularizer of $10^{-8}I$. At attachment the kinematic estimate is retained and RLS begins with covariance $100I$. This changes adaptation, not the velocity command law or servo. Neither baseline is the ideal velocity-execution simulation used in the midterm.
+
+The Xu versus Xu+RLS comparison holds the rate servo and dynamic update law fixed, so it measures the effect of replacing the kinematic update within this adapter. Comparing either Xu adapter with PABTA changes both the estimator and the control formulation; any difference in that comparison cannot be assigned to identification alone.
+
+\subsection{Payload Identification for Torque Control}
+Let $m_r$ be the unloaded robot mass, $\vect u_E$ the terminal-link axial unit vector, and $\vect v_r$ the unloaded model's tool velocity relative to its center of mass. For an axial attachment, the measured inertial tool velocity $\vect v$ satisfies
+\begin{equation}
+ \vect v-\vect v_r = \vect V_C-r\vect v_r-e\dot{\vect u}_E,
+ \quad r=\frac{m_p}{m_r+m_p},\quad e=r d_p,
+ \label{eq:regressor}
+\end{equation}
+where $\vect V_C$ is the constant drift of the combined center of mass. Centering the samples removes this intercept. With $X_i=[-\vect v_{r,i},-\dot{\vect u}_{E,i}]$, $\vect y_i=\vect v_i-\vect v_{r,i}$, and $\vect p=[r,e]^T$, the estimator minimizes
+\begin{equation}
+ \sum_i\|(\vect y_i-\bar{\vect y})-(X_i-\bar X)\vect p\|^2
+ +(\vect p-\vect p_0)^T D(\vect p-\vect p_0),
+ \label{eq:fit}
+\end{equation}
+with $D=10^{-4}\operatorname{diag}(0.18^{-2},0.12^{-2})$. The prior $\vect p_0$ corresponds to a 30 kg payload and a 0.15 m axial offset. In the configurations tested here, the search imposes $0\le r\le2/3$ and $-0.30r\le e\le0.55r$ in SI units. The fit accumulates post-capture measurements. The loaded model uses $\hat m_p=m_r\hat r/(1-\hat r)$ and $\hat d_p=\hat e/\hat r$ when $\hat r>10^{-8}$. It uses the nominal inertia $\hat I_p=\tfrac12\hat m_p(0.15~\mathrm{m})^2$ rather than estimating inertia or a lateral offset. The simulation can therefore test a mismatch between estimated and actual inertia.
+
+\subsection{Payload-Adaptive Budget-Aware Torque Allocation}
+PABTA chooses a normalized torque $\vect u=\vect\tau/\tau_s$, where $\tau_s$ is stall torque. With $\vect e_x=\vect x-\vect x_d$, the Cartesian target acceleration is $\ddot{\vect x}_d-20\dot{\vect e}_x-400\vect e_x$ in SI units. The attitude target is $-20(\dot\theta_b+60\sin(\theta_b/2))$ for a desired base angle of zero. In the Hamilton, scalar-first, passive convention the error quaternion is $(\cos(\theta_b/2),0,0,\sin(\theta_b/2))$, so the sine term is its out-of-plane vector component. The restoration multiplier is
+\begin{equation}
+ \beta=0.01+0.99\min\left(1,
+ \frac{|\theta_b|+0.1\,\mathrm{s}\,|\dot\theta_b|}{\bar\theta}
+ \right)^2 ,
+ \label{eq:beta}
+\end{equation}
+where $\bar\theta$ is the attitude budget. The rate term can increase attitude priority when the base is rotating, even if the current angle is small. The multiplier is bounded between 0.01 and 1. Scheduling it changes the relative weight in the current torque allocation; it does not predict a sequence of future torques or guarantee that the base stops inside the budget.
+
+Let $A_x$ and $A_b$ be the torque coefficients of the Cartesian and base acceleration maps when the input is $\vect u$. The allocator scales the base acceleration residual by $\beta\|A_x\|_F/\sqrt{2\max(10^{-12},\|A_b\|_2^2)}$ and divides the combined residual by $\max(0.1,\|A_x\|_F/\sqrt{3})$. Denote the resulting residual by $\vect r(\vect u)$. The objective, up to a positive constant factor, is
+\begin{align}
+ \min_{\vect u\in\mathcal U(\dot{\vect q})}\quad
+ &\|\vect r(\vect u)\|^2+10^{-6}\|\vect u\|^2\nonumber\\
+ &+100\,\dist^2(s_b(\vect u),[-1,1])\nonumber\\
+ &+100\sum_{j=1}^3\dist^2(s_{q,j}(\vect u),[-1,1]),
+ \label{eq:allocation}
+\end{align}
+where $\dist$ is the distance to an interval, and
+\begin{align}
+ s_b(\vect u)&=\frac{\ddot\theta_b(\vect u)+2\lambda\dot\theta_b+
+                    \lambda^2\theta_b}{\lambda^2\bar\theta},\nonumber\\
+ s_{q,j}(\vect u)&=\frac{\dot q_j+T_v\ddot q_j(\vect u)}{\bar v},
+ \quad \lambda=10~\mathrm{s}^{-1},\quad T_v=50~\mathrm{ms}.
+ \label{eq:soft}
+\end{align}
+Here $\bar v$ is the allocator's internal joint-speed target, distinct from the limit used to score the executed speed. The predicted accelerations make these penalty terms depend on the chosen torque. The attitude and speed terms are soft. Original PABTA has no finite acceleration constraint. Its hard torque box $\mathcal U$ uses measured joint speed. In the motor model, available torque falls toward zero at no-load speed in the motoring direction, while the braking bound remains at stall torque. The plant clips the request at its simulated rate at each integration stage. Figure~\ref{fig:architecture} summarizes the control loop.
+
+\section{Simulation Setup and Assumptions}
+\subsection{Matched Maneuvers and Comparators}
+The confirmatory suite uses a 78 kg unloaded robot. Its 61.2 kg base has a planar inertia of $26.112~\mathrm{kg\,m^2}$ and a shoulder offset of 0.8 m. The three arm links have lengths approximately $1.512$, $1.353$, and $1.327$ m, with the remaining 16.8 kg distributed in proportion to link length, centers at the midpoints, and rod inertias. Starting absolute link headings are $45^\circ,-30^\circ,-90^\circ$. The Cartesian reference is a circle or ellipse with 20 mm horizontal radius, 10 s period, and 2 s speed ramp. The ellipse has a 10 mm vertical radius.
+
+The suite contains 24 distinct simulated capture conditions: two paths, three payload masses (12, 48, and 85 kg), and four attachment times (3.0, 5.5, 8.0, and 10.5 s). The axial offsets span 0.18--0.34 m, closing speeds 4--32 mm/s, and payload inertias 0.65--2.75 times the corresponding nominal inertia. The test profiles vary noise, bias, and sensing delay. Each capture is evaluated with both a $0.05^\circ$ and a $0.25^\circ$ attitude budget, giving 48 evaluations per controller, with two evaluations per capture condition. All controllers share the unloaded approach, the impact, the sensor disturbance realization for the case, and the Cartesian reference. The reference is not reset, slowed, or replanned after capture. The final study replaces the midterm proposal's single 8 s circular return and no-capture comparison with matched capture trials at multiple phases. The controllers still track the same timed reference within each trial.
+
+In addition to the Xu adapters, we compare three torque baselines. The fixed-weight allocator sets $\beta=1.0$ and retains both soft penalties. Computed torque uses a damped task inverse, inverse dynamics, and a joint-rate governor; its selected attitude weight and damping parameter are 0.30 and 0.08. Torque model predictive control (MPC) uses a local model frozen over a 12-sample (240 ms) horizon, a selected attitude weight of 0.5, and OSQP \cite{osqp} with hard motor bounds and penalized slack for predicted attitude, speed, and acceleration. The four torque controllers share the online estimator in \eqref{eq:fit}. The Xu adapters share Cartesian and attitude feedback coefficients of 20 and 60, respectively, and the rate servo described above. Their gradient gains are inherited from the Python Xu implementation; neither Xu nor original PABTA was tuned on the six development captures. Those captures were used to select the fixed-weight, computed-torque, and MPC settings. The fixed-weight grid $\beta\in\{0.01,0.10,0.40,1.00\}$ gave three full passes for every candidate; $\beta=1.00$ had the lowest mean normalized loss and was frozen before confirmation. The no-attitude ablation removes both PABTA's restoration residual and its soft attitude penalty; the fixed-weight comparison separately tests the restoration schedule.
+
+\subsection{Criteria and Numerical Settings}
+A full pass requires a Cartesian RMS and a terminal error both at most 2 mm, absolute attitude within the assigned budget, joint speed at most $0.25~\mathrm{rad/s}$, finite acceleration at most $4~\mathrm{rad/s^2}$, and applied torque within the directional motor envelope. The stall torque is $54.2461~\mathrm{N\,m}$, the no-load speed $8~\mathrm{rad/s}$, and the torque comparison tolerance $10^{-9}$ N\,m. We score the interval from attachment through 11 s afterward, checking the physical limits at the integration stages. The velocity jump in \eqref{eq:impact} is reported separately rather than divided by a timestep and counted as finite actuator acceleration.
+
+For a window of length $T$, define the inertial position error $e(t)=\|\vect x(t)-\vect x_d(t)\|_2$. Tracking RMS and terminal error are
+\begin{equation}
+ E_{\mathrm{rms}}=
+ \sqrt{\frac{1}{T}\int_{t_c}^{t_c+T}e(t)^2\,dt},
+ \qquad E_{\mathrm{end}}=e(t_c+T).
+ \label{eq:metrics}
+\end{equation}
+The integral is evaluated by the trapezoidal rule at the logged controller times. The motion limits instead use the largest absolute values across the integration stages and, for speed and acceleration, across all three joints. We report pass counts and paired differences directly; the two attitude budgets for each capture do not constitute independent repetitions.
+
+A controller command is updated every 20 ms. Fourth-order Runge--Kutta (RK4) integrates the plant with eight 2.5 ms substeps per update. PABTA uses warm-started projected iterations, a projected-gradient tolerance of $10^{-6}$, and a cap of 4000 iterations in the confirmatory suite. Finite returned iterates are used and residual exceedances are logged. MPC uses absolute and relative OSQP tolerances of $2\times10^{-4}$, an 800-iteration cap, and a normalized constraint acceptance residual of 0.005; a rejected solution uses a clipped rate-damping fallback. The primary physics replay is not gated by wall-clock timing. A separate serial timing replay holds the prior finite torque on an over-deadline or nonfinite request.
+
+\section{Implementation Verification}
+We evaluate \eqref{eq:impact} by checking the total robot--payload momentum and the relative velocity after attachment. For the separate 10 kg demonstration, the linear and angular momentum residuals at impact are $1.14\times10^{-16}$ kg\,m/s and $1.11\times10^{-16}$ kg\,m$^2$/s. The relative grasp-velocity residual is $1.07\times10^{-17}$ m/s and the tool-position discontinuity is $4.97\times10^{-16}$ m. An independent sum over the bodies yields a maximum energy--work residual of $2.87\times10^{-15}$ J within a continuous phase. This is a mechanical consistency check, not a measurement of electrical energy. Conservation is also used in the reduced plant, so small momentum residuals alone do not establish integration accuracy.
+
+We repeat the 10 kg case with RK4 substeps from 5 to 0.15625 ms, keeping the 20 ms update period, and compare with the DOP853 implementation in SciPy \cite{hairer} (relative tolerance $10^{-12}$, absolute tolerance $10^{-14}$, maximum step 2.5 ms). The fixed-command comparison replays the input sequence to isolate integration error; the closed-loop comparison recomputes the controller. Across the closed-loop refinements, tracking RMS differs from DOP853 by less than $6.2\times10^{-7}$ mm. At the 2.5 ms substep, the difference between the two runs' stage-based peak attitude magnitudes is $1.42\times10^{-6}$ deg. The maximum pointwise difference between logged angles, the quantity plotted in Fig.~\ref{fig:numerics}, is instead $4.61\times10^{-4}$ deg. The corresponding pointwise position difference is $1.19\times10^{-4}$ mm, about four orders of magnitude below the 2 mm tracking threshold. The closed-loop differences are not monotone. This comparison includes changes to the recomputed commands as well as integration error; it does not isolate the source of the residual. This supports the resolution used for the 10 kg example. We separately test the confirmatory case that distinguishes PABTA from MPC in Section~\ref{sec:crossover}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{integration.pdf}
+\caption{RK4 refinement against DOP853 on the 10 kg capture. Both panels show maximum pointwise differences at logged times. Fixed-command replay isolates integration error; closed-loop runs recompute the control. The 20 ms controller period is unchanged.}
+\label{fig:numerics}
+\end{figure}
+
+\section{Results and Discussion}
+\subsection{From Xu's Controller to PABTA}
+We first compare a 10 kg circular capture at 4 s, with a 0.25 m axial offset and a 10 mm/s closing speed. This separate example uses a 20 mm radius, a 6 s period, and tracking through 15 s. Its attitude budget is $5^\circ$. The allocator targets $0.245~\mathrm{rad/s}$ internally, while the executed speed limit is $0.25~\mathrm{rad/s}$. The allocator allows 40,000 iterations rather than the 4000 used in confirmation, so this demonstration is not a matched iteration-budget comparison. Post-capture tracking RMS is 0.5635 mm for the Xu adapter, 0.4222 mm for Xu with RLS, and 0.0130 mm for PABTA. Peak base-angle magnitudes are $0.02066^\circ$, $0.01984^\circ$, and $0.00432^\circ$, respectively (Fig.~\ref{fig:capture10}). All three pass the demonstration. PABTA uses greater peak torque and acceleration: 8.29 N\,m and $0.797~\mathrm{rad/s^2}$, versus 1.10 N\,m and $0.212~\mathrm{rad/s^2}$ for Xu.
+
+The base-angle oscillation in this example remains within the budget over the logged interval; the simulation does not establish asymptotic settling. The PABTA estimate ends at 10.30 kg and 0.235 m, versus a true mass of 10 kg and offset of 0.25 m. The offset still differs from the truth by about 6\%, despite the small tracking error. The RLS change improves tracking in this matched example, but does not produce an extra pass because all methods already succeed. On the confirmatory suite it reduces the Xu adapter's full-pass count from 8 to 6 (Table~\ref{tab:full}). A smaller tracking error in one maneuver does not establish that changing the estimator is sufficient for the task.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{capture_circle_ellipse.pdf}
+\caption{Circle and ellipse capture comparison. Panels (a), (c), and (d) show the 10 kg circle (capture at 4 s); (b) and (e) show the 48 kg confirmatory ellipse (case \texttt{c05p2\_0.05}, capture at 5.5 s). Within each case, the methods share the unloaded approach and post-impact state. Dashed vertical lines mark capture. Plot scales differ.}
+\label{fig:capture10}
+\end{figure*}
+
+The circular reference has constant curvature and, in the 10 kg demonstration, constant speed; all three controllers keep the tracking RMS below 1 mm. An ellipse has varying curvature, and its speed also varies even after the prescribed phase rate becomes constant. In the 48 kg ellipse (Fig.~\ref{fig:capture10}(b) and (e)), the post-capture tracking RMS is 17.99 mm for Xu, 79.38 mm for Xu+RLS, and 0.051 mm for PABTA. PABTA is the only one of these three methods to pass all criteria. The two demonstrations also differ in payload, impact conditions, and attitude budget, so this comparison does not establish that the ellipse alone caused the gap. In the confirmatory 48 kg circle at the same capture time and attitude budget, both Xu variants also fail under a different disturbance profile.
+
+\subsection{Full Post-Capture Maneuver}
+PABTA and fixed-weight torque allocation pass the same 22 cases in the prespecified 11 s evaluation (Table~\ref{tab:full}). MPC passes 21 of those 22 and no additional case, but meets the attitude criterion in 27 evaluations, versus 26 for PABTA. Computed torque passes 18, and the Xu and Xu+RLS adapters pass 8 and 6. At $0.05^\circ$, PABTA and fixed weighting each pass 11 of 24, versus 10 for MPC. At $0.25^\circ$, all three pass 11 of 24. The original allocator is competitive with the torque baselines on the joint criteria, but the one-evaluation difference from MPC does not establish a general advantage. By capture time (3.0, 5.5, 8.0, and 10.5 s), Xu passes 4, 4, 0, and 0 of 12 evaluations per time; Xu+RLS passes 4, 2, 0, and 0; PABTA passes 8, 10, 2, and 2. The trial profiles also vary, so these counts do not isolate an effect of capture phase.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{tracking_attitude.pdf}
+\caption{Post-capture tracking and attitude across the confirmatory suite, separated by attitude budget. Being inside both dotted limits is not sufficient for a full pass: terminal tracking and actuator criteria must also be met.}
+\label{fig:tradeoff}
+\end{figure*}
+
+\begin{table}[!t]
+\caption{Confirmatory Passes by Criterion (48 Evaluations per Method)}
+\label{tab:full}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Method & Trk. & Att. & Speed & Torque$^{a}$ & Accel. & Full\\
+\midrule
+Xu$^{b}$        & 8  & 9  & 8  & 48 & 8  & 8\\
+Xu + RLS$^{b}$  & 8  & 7  & 8  & 48 & 6  & 6\\
+Computed torque & 24 & 20 & 18 & 48 & 26 & 18\\
+Torque MPC      & 26 & 27 & 23 & 48 & 28 & 21\\
+Fixed-weight torque & 26 & 26 & 22 & 48 & 27 & 22\\
+PABTA           & 26 & 26 & 22 & 48 & 28 & 22\\
+PABTA, no att.  & 42 & 0  & 36 & 48 & 34 & 0\\
+\bottomrule
+\end{tabular}
+\par\smallskip $^{a}$Common plant clipping keeps applied torque within the envelope for all methods.
+\par $^{b}$The Xu adapters do not use the attitude budget in control:
+one trajectory per capture is scored against both budgets. The 8 and 6
+full passes represent 4 and 3 distinct capture conditions.
+\end{table}
+
+Figure~\ref{fig:tradeoff} shows why low tracking error alone is insufficient. Removing both attitude terms from PABTA increases tracking passes from 26 to 42 but reduces attitude passes from 26 to zero. Changing only the scheduled restoration weight to a calibrated constant preserves every full pass. The first result shows that explicit attitude regulation matters for this task. The second does not show that varying the weight improves the full-pass count.
+
+In a separate nominal suite, PABTA, MPC, and fixed-weight torque each pass 12 of 12. In the archived 25-case stress suite, the corresponding full-pass counts are 8, 6, and 8, versus 10 for computed torque. Neither suite is pooled with the confirmatory captures.
+
+\subsection{Immediate Post-Capture Response}
+The full score does not show when a limit is first exceeded. We re-score the saved trajectories over the first 240 ms (one MPC preview horizon) and first 1 s after attachment. These windows were chosen after the confirmatory runs, so the analysis is exploratory. We use time-weighted Cartesian RMS over each window and the original stage-based attitude, speed, acceleration, and torque limits. There is no short-window terminal criterion because the reference continues. The acceleration check starts at the first finite post-attachment interval and excludes the impulse.
+
+\begin{table}[!t]
+\caption{Combined Tracking and Physical-Limit Passes After Capture}
+\label{tab:transient}
+\centering\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & First 240 ms & First 1 s & Full 11 s\\
+\midrule
+Xu              & 26/48 & 12/48 & 8/48\\
+Xu + RLS        & 14/48 & 10/48 & 6/48\\
+Computed torque & 27/48 & 26/48 & 18/48\\
+Torque MPC      & 27/48 & 27/48 & 21/48\\
+Fixed-weight torque & 32/48 & 30/48 & 22/48\\
+PABTA           & 33/48 & 31/48 & 22/48\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The proposed RLS change fails the benchmark's improvement criterion: it yields 6 rather than 8 full passes and 6 rather than 8 acceleration passes, while tracking, speed, and torque pass counts are unchanged. In the first 240 ms it passes only 14 of 48 evaluations versus 26 for Xu (Table~\ref{tab:transient}). Acceleration is the first failed criterion in 33 Xu+RLS evaluations versus 24 for Xu. This is consistent with the importance of acceleration-level control discussed by Dal and Shah~\cite{dal}; it does not isolate the covariance initialization as the cause.
+
+PABTA has the most combined passes in both early windows (Table~\ref{tab:transient}). In the first second, five evaluations pass only for PABTA and one only for MPC. Against fixed weighting, one passes only for PABTA and none only for fixed weighting. Median peak joint acceleration over that second is $2.27~\mathrm{rad/s^2}$ for PABTA, $3.29~\mathrm{rad/s^2}$ for MPC, and $2.50~\mathrm{rad/s^2}$ for fixed weighting. PABTA has lower peaks in 36 paired evaluations against MPC and 35 against fixed weighting. MPC still has lower median tracking RMS in the window, and fixed weighting has lower median peak attitude relative to the budget. The advantage is in meeting the criteria together during the transient, not lower error on every metric or demonstrated faster settling.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{matched_capture.pdf}
+\caption{Matched examples at a $0.05^\circ$ budget: the 12 kg circle is the only full-maneuver disagreement between PABTA and MPC; the 85 kg circle is a shared failure. The vertical dashed line marks attachment. Joint utilization is the larger ratio of executed speed or finite acceleration to its limit. Panel scales differ. The inset shows peak finite joint acceleration in the first 0.5 s of the 12 kg replay; the dotted line marks $4~\mathrm{rad/s^2}$.}
+\label{fig:matched}
+\end{figure*}
+
+\subsection{A Disagreement and a Shared Failure}
+\label{sec:crossover}
+In the 12 kg circle, MPC reaches $4.19~\mathrm{rad/s^2}$ immediately after attachment, above the $4.00~\mathrm{rad/s^2}$ gate. PABTA reaches $1.47~\mathrm{rad/s^2}$ and passes, as does fixed weighting. MPC's full-window tracking RMS and peak attitude in this case are smaller than PABTA's. Its capture optimization returned an accepted solution and the motor was not saturated. In two diagnostic replays, MPC passes when given the true payload model, and also when retaining the estimator but setting closing speed to zero. Each change removes the breach in that case; the replays do not identify a single cause for all failures.
+
+To test whether this disagreement was caused by the integration step, we reran case \texttt{c01p2\_0.05} with closed-loop RK4 substeps of 2.5, 1.25, 0.625, and 0.3125 ms, holding the 20 ms controller update, reference, seed, and solver settings fixed. Across all four resolutions, PABTA passes every criterion and MPC fails only the acceleration criterion. Table~\ref{tab:refinement} reports the peak accelerations and pass decisions at each resolution. For each controller, the change in peak acceleration from the coarsest to the finest step is below $10^{-7}~\mathrm{rad/s^2}$. This checks the case that separates the two controllers, not every confirmatory case. The refinement used Python 3.12.16 with the numerical library versions listed in the reproducibility statement.
+
+\begin{table}[!t]
+\caption{Closed-Loop RK4 Refinement for the 12 kg Circle}
+\label{tab:refinement}
+\centering\footnotesize
+\begin{tabular}{@{}r rl rl@{}}
+\toprule
+Substep & \multicolumn{2}{c}{PABTA} & \multicolumn{2}{c}{Torque MPC} \\
+(ms) & Peak accel. & Result & Peak accel. & Result \\
+\midrule
+2.5000 & 1.46559 & Pass & 4.18725 & Fail\\
+1.2500 & 1.46559 & Pass & 4.18725 & Fail\\
+0.6250 & 1.46559 & Pass & 4.18725 & Fail\\
+0.3125 & 1.46559 & Pass & 4.18725 & Fail\\
+\bottomrule
+\end{tabular}
+\par\smallskip Peak acceleration in $\mathrm{rad/s^2}$; limit $4.00~\mathrm{rad/s^2}$.
+\end{table}
+
+In the 85 kg shared failure, both controllers first exceed the joint-speed limit. Giving them the true payload model does not make either pass; removing relative closing speed does. This illustrates a failure which cannot be corrected by exact parameter knowledge alone under the tested controllers. The zero-closing-speed replay changes the task and does not establish feasibility of the original capture. The true-model checks cover only these two cases; they do not separate estimation error from controller limitations across all 48 evaluations.
+
+\subsection{Timing and Limitations}
+In the four-case serial timing replay (2200 calls per method), PABTA's median and 99th-percentile control times are 4.56 and 5.90 ms, versus 2.70 and 8.77 ms for MPC. PABTA misses one 20 ms deadline, and that episode still passes the physical criteria with a hold-last-torque fallback. MPC misses none. This timing scope includes estimation, model assembly, and controller computation but not common plant integration or logging. It does not establish an onboard real-time guarantee.
+
+The results are limited to the simulated planar geometry, prescribed approach and reference, and idealized rigid grasp. They do not establish successful grasp planning, contact-force control, or spacecraft stabilization in three dimensions. The nominal payload inertia can be wrong, the original attitude and speed terms do not guarantee executed limits, and acceleration is scored rather than enforced by original PABTA. Under the delayed-sensing profile, none of PABTA, MPC, or fixed-weight torque achieves a full pass. That profile combines disturbances, so this does not isolate the effect of delay. In the separately archived held-out suite, none of the compared controllers passes any of the 12 captures. The early-window result should be confirmed with prespecified windows in a fresh suite.
+
+\section{Conclusion}
+We extended the Xu reproduction to capture an unknown payload during an ongoing timed tracking task. Capture-triggered RLS reduced tracking error in the 10 kg demonstration but did not meet the proposed objective of improving capture performance: it reduced full passes from 8 to 6 on the confirmatory suite. Torque allocation with explicit attitude regulation improved completion over the tested Xu adapters. PABTA met the tracking, attitude, and actuator criteria together most often during the exploratory immediate post-capture windows, but over the full maneuver it tied calibrated fixed weighting on the same 22 evaluations. Explicit attitude regulation matters for this task; the tests do not establish that varying its restoration weight increases completion. The effect of capture phase remains open because disturbance profiles also varied. We replaced the proposed recovery-time and final return-error metrics with fixed-window scores and an 11 s terminal tracking error; these are not measures of settling time or return to the initial position.
+
+\section*{Reproducibility Statement}
+The MATLAB repository~\cite{xu-matlab-repo} contains the midterm reproduction. The final evaluation uses the Python finite-torque adapters, not an ideal-velocity MATLAB replay. The benchmark code and archived results are pinned at revision \texttt{cbd6562}~\cite{pabta-repo}. The reference environment uses Python 3.11.9, NumPy 2.4.6, SciPy 1.17.1, Numba 0.67.0, and OSQP 1.0.5. From the repository root, install the pinned dependencies with \texttt{python -m pip install -r} \path{open_mpc/confirmatory_capture/requirements-measured.txt}. The case parameters and seeds are in \path{open_mpc/confirmatory_capture/confirmatory_cases.json}, with selected settings in \path{frozen_settings.json} in the same directory. Download \path{pabta-confirmatory-data.zip} from the \href{https://github.com/Aman-Sunesh/space-robotics-pabta/releases/tag/final-project}{\texttt{final-project} release}. Run \texttt{python -B} \path{report/install_data.py} \path{pabta-confirmatory-data.zip} to verify and install the archive, then run \texttt{python -B} \path{report/regenerate.py} to audit saved trajectories and regenerate the main figure and table data. Newer changes on \texttt{main} provide documentation and figure-generation updates; the archived benchmark results remain pinned to \texttt{cbd6562}.
+
+For fresh runs, use \path{run_experiments.py} with \texttt{capture} and \path{refine_convergence.py} for the 10 kg test. The repository Quick Start lists the confirmatory workflow; \path{open_mpc/confirm_shared_failure.py} runs the 85 kg diagnostic. For the 12 kg refinement, run \texttt{python -B} \path{validation/check_12kg_refinement.py} from the repository root at commit \texttt{089a5e7}. The archived benchmark results remain pinned to \texttt{cbd6562}. This check used Python 3.12.16 and is not a cross-version validation of the full campaign. The final comparison tables use the original confirmatory trajectories.
+
+\begin{thebibliography}{00}
+\bibitem{xu} S. Xu, H. Wang, D. Zhang, and B. Yang, \textquotedblleft Adaptive zero reaction motion control for free-floating space manipulators,\textquotedblright\ \emph{IEEE Trans. Aerosp. Electron. Syst.}, vol. 52, no. 3, pp. 1067--1076, 2016, doi: 10.1109/TAES.2016.130715.
+\bibitem{nguyen} T. C. Nguyen-Huynh and I. Sharf, \textquotedblleft Adaptive reactionless motion and parameter identification in postcapture of space debris,\textquotedblright\ \emph{J. Guid. Control Dyn.}, vol. 36, no. 2, pp. 404--414, 2013, doi: 10.2514/1.57856.
+\bibitem{jiao} C. Jiao, J. Yang, X. Wang, and B. Liang, \textquotedblleft Adaptive coordinated motion control with variable forgetting factor for a dual-arm space robot in post-capture of a noncooperative target,\textquotedblright\ \emph{Int. J. Adv. Robot. Syst.}, vol. 16, no. 5, 2019, doi: 10.1177/1729881419872342.
+\bibitem{christidi} O.-O. Christidi-Loumpasefski, G. Rekleitis, and E. Papadopoulos, \textquotedblleft Concurrent parameter identification and control for free-floating robotic systems during on-orbit servicing,\textquotedblright\ in \emph{Proc. IEEE Int. Conf. Robot. Autom.}, 2020, pp. 6014--6020, doi: 10.1109/ICRA40945.2020.9197187.
+\bibitem{dal} P. N. Dal and S. V. Shah, \textquotedblleft Joint acceleration based adaptive reactionless manipulation of closed-loop multi-arm space robot in post-capture phase,\textquotedblright\ \emph{Acta Astronaut.}, vol. 226, pp. 439--457, 2025, doi: 10.1016/j.actaastro.2024.10.022.
+\bibitem{osqp}
+B. Stellato, G. Banjac, P. Goulart, A. Bemporad, and S. Boyd,
+\textquotedblleft OSQP: An operator splitting solver for quadratic programs,\textquotedblright\
+\emph{Math. Program. Comput.}, vol. 12, pp. 637--672, 2020,
+doi: 10.1007/s12532-020-00179-2.
+\bibitem{hairer}
+E. Hairer, S. P. N{\o}rsett, and G. Wanner,
+\emph{Solving Ordinary Differential Equations I: Nonstiff Problems},
+2nd ed. Springer, 1993, doi: 10.1007/978-3-540-78862-1.
+\bibitem{xu-matlab-repo}
+A. Sunesh, \textquotedblleft Free-floating space manipulator adaptive control: MATLAB reproduction,\textquotedblright\ GitHub. [Online]. Available: \url{https://github.com/Aman-Sunesh/free-floating-space-manipulator-adaptive-control}. Accessed: Oct. 2026.
+\bibitem{pabta-repo}
+A. Sunesh, \textquotedblleft Space Robotics PABTA,\textquotedblright\ GitHub, revision \texttt{cbd6562}. [Online]. Available: \url{https://github.com/Aman-Sunesh/space-robotics-pabta/tree/cbd6562}. Accessed: Dec. 13, 2026.
+\end{thebibliography}
+\end{document}
+

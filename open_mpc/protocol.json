@@ -1,0 +1,41 @@
+{
+  "source": "OSQP 1.0.5 / public receding-horizon QP example, plant adapter in torque_mpc.py",
+  "version": "1.0.5",
+  "candidate_grid": [
+    [
+      8,
+      0.5
+    ],
+    [
+      8,
+      2.0
+    ],
+    [
+      12,
+      0.5
+    ],
+    [
+      12,
+      2.0
+    ]
+  ],
+  "chosen": [
+    12,
+    0.5
+  ],
+  "selection": "maximize full passes; then minimize mean log(1+RMS_mm); then minimum worst attitude",
+  "development_count": 8,
+  "sample_s": 0.02,
+  "contact": "shared Xu approach, common modeled impulse",
+  "manifest_sha256": "4ee3fd8a9a1104ef0e8a3b5b906fe6a2a444f81182385936d409f0d5f69c473e",
+  "timing": "serial four-case subset; estimator and controller; warmup per method; per-episode first setup included",
+  "constraint_tolerance": 0.005,
+  "OSQP_abs_rel_tolerance": 0.0002,
+  "maximum_iterations": 800,
+  "timing_case_indices": [
+    1,
+    6,
+    20,
+    31
+  ]
+}

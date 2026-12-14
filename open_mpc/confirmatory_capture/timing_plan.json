@@ -1,0 +1,13 @@
+{
+  "ids": [
+    "c01p01_0.05",
+    "c02p01_0.25",
+    "c06p02_0.05",
+    "c04p01_0.25"
+  ],
+  "warmup": "Run first selected case once per method",
+  "rotate_method_order": true,
+  "control_deadline_ms": 20.0,
+  "timer": "Starts after observation and immediately before estimation and control. Stops before wrapper, plant, timing log and fallback.",
+  "scope": "Serial replay of four already-counted cases. Cold refers to the first post-capture control call of each case with no solver setup. Warm C/Python imports and JIT."
+}

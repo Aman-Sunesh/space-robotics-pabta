@@ -1,0 +1,17 @@
+{
+  "parameters": {
+    "OSQP MPC": [
+      12,
+      0.5
+    ],
+    "Fixed-weight torque": [
+      1.0
+    ],
+    "Computed torque": [
+      0.3,
+      0.08
+    ]
+  },
+  "protocol_sha256": "21b60a8122161978c3451ef88458617b8796c1ceaa5f74bb4c47cfb755615ae3",
+  "development_scores_sha256": "b4854779d317a69b2c90bdbb145450f8b15446ef48376485ec770ba26fdf6447"
+}

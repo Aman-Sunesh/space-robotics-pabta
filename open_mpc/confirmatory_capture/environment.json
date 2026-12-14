@@ -1,0 +1,15 @@
+{
+  "python": "3.11.9",
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.5",
+    "numba": "0.67.0",
+    "llvmlite": "0.49.0",
+    "matplotlib": "3.11.1",
+    "osqp": "1.0.5",
+    "pillow": "12.3.0"
+  }
+}

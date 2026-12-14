@@ -1,0 +1,18 @@
+{
+  "asset": "pabta-confirmatory-data.zip",
+  "sha256": "0b8345faecbbd440ba3732b08fb2734f0a9c5f5f8e0e49ddd797f9c9f9714c86",
+  "files": {
+    "open_mpc/confirmatory_capture/confirmatory_controls.npz": "c3a97c0587cc24db9a4be2e9fc6aeb899876cfb9fcbde9b712a8a013657d0b8f",
+    "open_mpc/confirmatory_capture/confirmatory_mpc_solver.npz": "b658a2a13462992aa0c126577b918b3fa71eea62bf758829d9e93cea7179acbe",
+    "open_mpc/confirmatory_capture/confirmatory_stages.npz": "895c2714e5b266f22bc71a02b668e775690ddfd6077f023190e48d44586a926a",
+    "open_mpc/confirmatory_capture/confirmatory_trajectories.npz": "a6f19d76e95c68339e80e3db7dcb648d21caad0da6c3560751324158abb677d4",
+    "open_mpc/confirmatory_capture/diagnostic_controls.npz": "22399e6762258edbfcb712129a7d7c33bada4718321299eed8b11f18b82ce5a7",
+    "open_mpc/confirmatory_capture/diagnostic_mpc_solver.npz": "9b40a6df58f883a3a1530dd5d1ba6a2d69caab9764e5585e1e62ae997cb8976e",
+    "open_mpc/confirmatory_capture/diagnostic_stages.npz": "083bb534b0c3ea1c0404e29cbb0f815731b27abafa380d5e44dbeb7bfddd17c9",
+    "open_mpc/confirmatory_capture/diagnostic_trajectories.npz": "eb25dd03627bb22e2141d3162800c0e75f0c0761bd5c7d013bbcb30b2795e1d3",
+    "open_mpc/confirmatory_capture/shared_failure_diagnostic_controls.npz": "ff69c7ef9a68a4b9bacc2f4a8711d4ce7d59ce3394943e2dadbe6a6ff4bf3f78",
+    "open_mpc/confirmatory_capture/shared_failure_diagnostic_mpc_solver.npz": "9687a2da6d98e5ed104f9b9626c679b334635500341076e1f86fda527fe85d6d",
+    "open_mpc/confirmatory_capture/shared_failure_diagnostic_stages.npz": "26ace2a877cef73a01430e59da0fd7ace5313914ed3750c7664e27d7ad1a02ce",
+    "open_mpc/confirmatory_capture/shared_failure_diagnostic_trajectories.npz": "29beb72d3f258936b651be0519d3e3d199efda5e2e1cd2bc16f2bebac97058ad"
+  }
+}
