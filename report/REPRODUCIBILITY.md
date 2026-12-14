@@ -28,12 +28,4 @@ The installer checks the archive and its 12 trajectory files against [data-asset
 
 The case manifests, random seeds, benchmark protocol, and selected controller settings are in [open_mpc/confirmatory_capture/](../open_mpc/confirmatory_capture/). The benchmark uses a 20 ms controller period and eight RK4 substeps per update. See the [README](../README.md#rerun-the-simulations) for fresh-run commands. Exact decimals and timing may vary across machines; the report uses the saved reference outputs.
 
-The [eight-page PDF](report.pdf) and [LaTeX source](report.tex) are in this directory. From `report/`, use pdfLaTeX with Times-compatible IEEEtran fonts for the report pagination:
-
-```sh
-mkdir -p generated/build
-pdflatex -output-directory=generated/build report.tex
-pdflatex -output-directory=generated/build report.tex
-```
-
-Building the LaTeX uses the figures bundled in `report/images/` and does not require downloading the trajectories.
+The final eight-page report is [report.pdf](report.pdf). Vector versions of its figures are in [images/](images/).
