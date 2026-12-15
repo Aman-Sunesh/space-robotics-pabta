@@ -22,7 +22,7 @@ The installer checks the archive and its 12 trajectory files against [data-asset
 | Fig. 6 — 12 kg and 85 kg captures | Confirmatory cases `c01p2_0.05` and `c03p1_0.05`; inset uses logged stage acceleration | `open_mpc/confirm_figures.py`, `plots/add_capture_inset.py` |
 | Table I — Full maneuver | Confirmatory episode scores and trajectory, command, and integration-stage logs | `open_mpc/confirm_results.py` and `report/regenerate.py` |
 | Table II — Short windows | Confirmatory episodes and trajectories | `report/score_short_windows.py` |
-| Table III — 12 kg RK4 refinement | `validation/refinement_12kg.csv` | `report/regenerate.py`; rerun with `python -B validation/check_12kg_refinement.py` |
+| Section VI-D — 12 kg RK4 refinement | `validation/refinement_12kg.csv` | `report/regenerate.py`; rerun with `python -B validation/check_12kg_refinement.py` |
 | Nominal, stress, and held-out counts | `open_mpc/mission_results/episodes.csv`, `open_mpc/stress_results/episodes.csv`, `data/heldout/episodes.csv`, and `open_mpc/episodes.csv` | `open_mpc/confirm_results.py` |
 | Serial timing | `serial_calls.csv`, `serial_summary.csv`, and `serial_deadline_replays.csv` under `open_mpc/confirmatory_capture/` | `open_mpc/confirm_timing.py` |
 
