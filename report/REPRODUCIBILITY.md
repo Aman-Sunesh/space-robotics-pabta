@@ -26,6 +26,6 @@ The installer checks the archive and its 12 trajectory files against [data-asset
 | Nominal, stress, and held-out counts | `open_mpc/mission_results/episodes.csv`, `open_mpc/stress_results/episodes.csv`, `data/heldout/episodes.csv`, and `open_mpc/episodes.csv` | `open_mpc/confirm_results.py` |
 | Serial timing | `serial_calls.csv`, `serial_summary.csv`, and `serial_deadline_replays.csv` under `open_mpc/confirmatory_capture/` | `open_mpc/confirm_timing.py` |
 
-The case manifests, random seeds, benchmark protocol, and selected controller settings are in [open_mpc/confirmatory_capture/](../open_mpc/confirmatory_capture/). The benchmark uses a 20 ms controller period and eight RK4 substeps per update. See the [README](../README.md#rerun-the-simulations) for fresh-run commands. Exact decimals and timing may vary across machines; the report uses the saved reference outputs.
+The case manifests, random seeds, benchmark protocol, and selected controller settings are in [open_mpc/confirmatory_capture/](../open_mpc/confirmatory_capture/). The benchmark uses a 20 ms controller period and eight RK4 substeps per update. See the [README](../README.md#rerun-the-benchmark) for fresh-run commands. Exact decimals and timing may vary across machines; the report uses the saved reference outputs.
 
 The final eight-page report is [report.pdf](report.pdf). Vector versions of its figures are in [images/](images/).
