@@ -19,7 +19,7 @@ This repository contains the **Python benchmark and final report** for a study o
 The study compares:
 
 - **Xu adapters**: the adaptive reaction-null-space controller of Xu *et al.* (2016), driven through a finite-torque rate servo, with gradient or **capture-triggered RLS** kinematic adaptation.
-- **PABTA** (payload-adaptive budget-aware torque allocation): online estimation of payload mass and axial center-of-mass offset, with per-step torque allocation under a measured motor envelope and a budget-aware attitude weight.
+- **PABTA** (payload-adaptive budget-aware torque allocation): online estimation of payload mass and axial center-of-mass offset, with per-step torque allocation under a speed-dependent motor limit and a budget-aware attitude weight.
 - **Torque baselines**: fixed-weight allocation, computed torque, and an OSQP-based torque MPC.
 
 The [final report](report/report.pdf) gives the model, frames, numerical settings, validation, and limitations. The [midterm MATLAB reproduction](https://github.com/Aman-Sunesh/free-floating-space-manipulator-adaptive-control) of Xu *et al.* is a separate project and is not needed here.
@@ -37,7 +37,7 @@ python -B report/install_data.py pabta-confirmatory-data.zip
 python -B report/regenerate.py
 ```
 
-The installer checks the archive against recorded SHA-256 checksums. Regeneration re-scores all **336 saved runs** and writes **Figures 1–6** and **Tables I–III** to `report/generated/`. The [evidence map](report/REPRODUCIBILITY.md) links each figure and table to its inputs and script.
+The installer checks the archive against recorded SHA-256 checksums. Regeneration re-scores all **336 saved runs** and writes **Figures 1–6**, **Tables I–II**, and the 12 kg refinement values to `report/generated/`. The [evidence map](report/REPRODUCIBILITY.md) links each figure and table to its inputs and script.
 
 ## Results
 
@@ -46,7 +46,7 @@ The installer checks the archive against recorded SHA-256 checksums. Regeneratio
 </p>
 <p align="center"><em>Matched 10 kg circular capture and 48 kg elliptical capture (report Fig. 4). All methods share the approach, impact state, and timed reference.</em></p>
 
-The confirmatory suite crosses **24 capture conditions** (circle and ellipse; 12, 48, and 85 kg; four capture times) with **two attitude budgets** (0.05° and 0.25°). A full pass requires tracking RMS and terminal error ≤ 2 mm, attitude within budget, joint speed ≤ 0.25 rad/s, acceleration ≤ 4 rad/s², and torque within the motor envelope.
+The confirmatory suite crosses **24 capture conditions** (circle and ellipse; 12, 48, and 85 kg; four capture times) with **two attitude budgets** (0.05° and 0.25°). A full pass requires tracking RMS and terminal error ≤ 2 mm, attitude within budget, joint speed ≤ 0.25 rad/s, acceleration ≤ 4 rad/s², and torque within the motor limit.
 
 | Controller | First 240 ms | First 1 s | Full maneuver |
 | --- | ---: | ---: | ---: |
@@ -68,12 +68,12 @@ Further figures: [tracking–attitude trade-off (Fig. 5)](report/images/tracking
 
 - **Momentum and impact:** linear and angular momentum residuals at attachment are about 10⁻¹⁶, and the energy–work residual within a continuous phase is about 10⁻¹⁵ J.
 - **Integration:** the 10 kg case is repeated with RK4 substeps from 5 to 0.156 ms and compared with SciPy's DOP853; closed-loop tracking RMS differs by less than 10⁻⁶ mm.
-- **Decisive case:** the 12 kg capture that separates PABTA from MPC keeps the same peak accelerations and pass decisions at every tested substep (Table III).
+- **Decisive case:** the 12 kg capture that separates PABTA from MPC keeps the same peak accelerations and pass decisions at every tested substep (Section VI-D).
 
 ```sh
 python -B run_experiments.py capture             # 10 kg capture example
 python -B refine_convergence.py                  # RK4 vs. DOP853 refinement
-python -B validation/check_12kg_refinement.py    # Table III, writes refinement_12kg.csv
+python -B validation/check_12kg_refinement.py    # 12 kg refinement, writes refinement_12kg.csv
 ```
 
 ## Rerun the benchmark
@@ -97,7 +97,7 @@ For the serial timing replay, run `python -B open_mpc/confirm_timing.py --plan` 
 adaptation/          Online payload mass and center-of-mass estimation
 controllers/         PABTA allocation, Xu regressors, bounded torque projection
 data/                10 kg capture, integration study, held-out suite
-model/               Planar rigid-body dynamics, geometry, motor envelope
+model/               Planar rigid-body dynamics, geometry, motor limits
 open_mpc/            Torque MPC, confirmatory benchmark, case settings and results
 plots/               Report figure generation and assembly
 report/              Final report, evidence map, data installer, regeneration
